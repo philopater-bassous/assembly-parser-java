@@ -1,0 +1,6 @@
+Checking file: prog4.txt
+Entering function: START
+Entering function: COMMANDS with token: MOVZ X1,#5
+Leaving function: COMMANDS Unsuccessful
+Leaving function: START Unsuccessful
+Parsing failed. File is NOT a legal SVC-V3 program.
